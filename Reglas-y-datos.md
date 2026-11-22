@@ -18,7 +18,7 @@
 Una única tabla, `book`, donde cada fila es un libro. No cambió respecto de la
 entrega anterior.
 
-![Tabla book](base-actual.png)
+![Tabla book](https://raw.githubusercontent.com/davidbytw/TrabajoWeb/refs/heads/tp6/base-actual.png)
 
 | Columna | Tipo | Nulo |
 |---|---|---|
